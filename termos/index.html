@@ -8,6 +8,8 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="alternate" hreflang="pt-PT" href="../termos/">
 <link rel="alternate" hreflang="es-ES" href="../es/terminos/">
+<link rel="alternate" hreflang="fr-FR" href="../fr/conditions/">
+<link rel="alternate" hreflang="en-GB" href="../en/terms/">
 <link rel="icon" href="../icone.png">
 <style>
 @font-face { font-family: Geist; src: url(../fontes/Geist-Variavel.ttf) format("truetype"); font-weight: 100 900; font-display: swap; }
@@ -30,7 +32,10 @@ a:hover { color: var(--destaque); }
   background: color-mix(in srgb, var(--cartao) 94%, transparent); backdrop-filter: blur(16px); box-shadow: 0 10px 30px -12px rgba(0,0,0,.35); }
 .nav .marca { display: flex; align-items: center; gap: 8px; padding: 0 10px 0 4px; font-weight: 600; text-decoration: none; }
 .nav .marca img { width: 28px; height: 28px; border-radius: 50%; }
-.nav .abas { display: flex; gap: 2px; padding-left: 8px; border-left: 1px solid var(--linha); }
+.nav .abas { display: flex; gap: 2px; padding-left: 8px; border-left: 1px solid var(--linha); 
+  min-width: 0; overflow-x: auto; scrollbar-width: none; } /* F4: os nomes franceses não cabem a 320 px: deslizam */
+.nav .abas::-webkit-scrollbar { display: none; }
+.nav > * { flex-shrink: 0; } .nav .abas { flex-shrink: 1; }
 .nav .abas a { padding: 7px 12px; border-radius: 999px; text-decoration: none; color: var(--suave); font-size: 14.5px; font-weight: 500; white-space: nowrap; }
 .nav .abas a:hover { color: var(--texto); }
 .nav .lingua { position: relative; border-left: 1px solid var(--linha); padding-left: 4px; }
@@ -65,6 +70,7 @@ h1 .fim { background: linear-gradient(90deg, var(--texto), var(--suave) 55%, var
 .indice a.ativo { color: var(--texto); border-left-color: var(--destaque); }
 .indice a.ativo span { color: var(--destaque); }
 .doc { max-width: 68ch; }
+.doc a { overflow-wrap: anywhere; }
 .doc p, .doc li { color: color-mix(in srgb, var(--texto) 86%, var(--suave)); }
 .doc h2 { margin: 64px 0 14px; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -.015em; }
 .doc h2.numerado { display: grid; grid-template-columns: 52px 1fr; align-items: baseline; }
@@ -133,7 +139,7 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
   .nav .lingua summary { padding: 7px 6px; font-size: 12px; letter-spacing: 0; gap: 3px; }
   .formulario { padding: 24px 20px; }
 }
-@media (max-width: 360px) { .nav .marca { display: none; } .nav .abas { border-left: 0; padding-left: 0; } }
+@media (max-width: 360px) { h1 { font-size: 42px; } .nav .marca { display: none; } .nav .abas { border-left: 0; padding-left: 0; } }
 @media (max-width: 340px) { .nav .abas a { padding: 7px 5px; font-size: 12.5px; } .nav .lingua summary { padding: 7px 4px; } .nav button { width: 30px; height: 30px; } }
 @media print {
   body { background: #fff; color: #000; } .nav, .progresso, .indice, .copiar, .saltar { display: none; }
@@ -147,7 +153,7 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
 <nav class="nav" aria-label="Documentos">
   <a class="marca" href="../"><img src="../icone.png" alt=""><span>CroquiMax</span></a>
   <div class="abas"><a href="../termos/" aria-current="page">Termos</a><a href="../privacidade/">Privacidade</a><a href="../consumidor/">Consumidor</a></div>
-  <details class="lingua"><summary aria-label="Língua: português. Escolher outra língua">PT<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><a href="../termos/" hreflang="pt-PT" lang="pt-PT" aria-current="true"><b>PT</b>Português</a><a href="../es/terminos/" hreflang="es-ES" lang="es-ES"><b>ES</b>Español</a></div></details>
+  <details class="lingua"><summary aria-label="Língua: português. Escolher outra língua">PT<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><a href="../termos/" hreflang="pt-PT" lang="pt-PT" aria-current="true"><b>PT</b>Português</a><a href="../es/terminos/" hreflang="es-ES" lang="es-ES"><b>ES</b>Español</a><a href="../fr/conditions/" hreflang="fr-FR" lang="fr-FR"><b>FR</b>Français</a><a href="../en/terms/" hreflang="en-GB" lang="en-GB"><b>EN</b>English</a></div></details>
   <button id="tema" type="button" aria-label="Mudar entre claro e escuro"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></button>
 </nav>
 <header class="topo">
@@ -294,6 +300,9 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
     raiz.dataset.tema = escuro ? "claro" : "escuro";
     try { localStorage.setItem("croquimax-tema", raiz.dataset.tema); } catch (e) {}
   });
+  // Separadores que não cabem (nomes compridos num ecrã estreito): mostrar o atual.
+  const abas = document.querySelector(".nav .abas"), atual = abas.querySelector("[aria-current]");
+  if (atual && abas.scrollWidth > abas.clientWidth) abas.scrollLeft = atual.offsetLeft - abas.offsetLeft - 8;
   // Lista das línguas: fecha ao carregar fora dela ou com Esc.
   const ling = document.querySelector(".lingua");
   document.addEventListener("click", e => { if (ling.open && !ling.contains(e.target)) ling.open = false; });
