@@ -228,6 +228,8 @@ body.entrada { overflow-x: hidden; }
   const primeira = ios ? "apple" : /Android|CrOS/.test(ua) ? "play" : /Windows/.test(ua) ? "ms" : "";
   const b = primeira && lojas.querySelector(`[data-loja="${primeira}"]`);
   if (b) lojas.prepend(b);
+  // No iPhone e no iPad só a App Store (quando já houver o botão dela).
+  if (ios && b) lojas.querySelectorAll('.loja:not([data-loja="apple"])').forEach(x => x.remove());
 })();
 </script>
 </body>
