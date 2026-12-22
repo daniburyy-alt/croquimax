@@ -157,7 +157,7 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
 </nav>
 <header class="topo">
   <h1>Datenschutz-<br><span class="fim">erklärung</span></h1>
-  <p class="meta">CroquiMax für Android, iPhone, iPad und Windows · Version 1.6 vom 16.12.2026 · gültig ab der ersten öffentlichen Version der App · Übersetzung des portugiesischen Textes mit gleichem Inhalt</p>
+  <p class="meta">CroquiMax für Android, iPhone, iPad und Windows · Version 1.7 vom 22.12.2026 · gültig ab der ersten öffentlichen Version der App · Übersetzung des portugiesischen Textes mit gleichem Inhalt</p>
 </header>
 <div class="corpo">
   <aside class="indice" aria-label="Inhalt"><p>In diesem Dokument</p><ol id="lista"></ol></aside>
@@ -167,7 +167,8 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
     Intelligenz. Skizzen, Notizen, Kennzeichen und Maße bleiben auf Ihrem Gerät und werden weder an den
     Verantwortlichen der App noch an Dritte gesendet. Nur wenn Sie die Karte verwenden, fragt das Gerät Kartenbilder
     und -daten bei öffentlichen Diensten an; diese erhalten Ihre IP-Adresse und den angefragten Kartenausschnitt (oder
-    den Suchtext).
+    den Suchtext). Wenn Sie auf „Meinen Standort verwenden“ tippen, ist dieser Ausschnitt der Ort, an dem Sie sich
+    befinden.
   </div>
 
   <h2>1. Verantwortlicher</h2>
@@ -195,9 +196,15 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
 
   <h2>3. Standort („Meinen Standort verwenden“)</h2>
   <p>Unter Android, iPhone und iPad fragt die App nach der Berechtigung für Ihren Standort <strong>nur, wenn Sie auf der Karte auf
-    „Meinen Standort verwenden“ tippen</strong>. Die Position wird einmal gelesen, um die Karte zu zentrieren, und
-    weder gespeichert noch gesendet. Sie können die Berechtigung in den Systemeinstellungen verweigern oder
-    widerrufen; der Rest der App funktioniert weiter. Die Windows-Version verwendet keinen Standort.</p>
+    „Meinen Standort verwenden“ tippen</strong>. Die Position wird einmal gelesen, in diesem Moment. Die Karte öffnet
+    sich an dieser Stelle, und die App markiert darum herum den Bereich der Skizze (120 × 80 Meter oder die Größe, die
+    Sie bereits gewählt haben). Dafür fragt Ihr Gerät sofort die Kartenbilder und die Straßen dieses Bereichs bei den
+    in Punkt 4 genannten Diensten an. Diese Dienste erfahren so, wo Sie sich befinden: der Dienst für die Kartenbilder
+    die Gegend; die Dienste für die Straßen der Skizze den genauen Bereich, zentriert auf Ihre Position.</p>
+  <p>Die Position wird nicht an den Verantwortlichen der App gesendet; er erhält und speichert sie nicht. Wenn Sie
+    die Skizze erstellen, wird der gewählte Bereich in der Skizzendatei auf Ihrem Gerät gespeichert. Sie können die
+    Berechtigung in den Systemeinstellungen verweigern oder widerrufen; der Rest der App funktioniert weiter (Sie
+    können den Ort über die Adresse oder die Koordinaten suchen). Die Windows-Version verwendet keinen Standort.</p>
 
   <h2>4. Kartendienste (nur wenn Sie die Karte verwenden)</h2>
   <p>Um die Karte anzuzeigen, einen Ort zu suchen oder die Straßenskizze zu erzeugen, verbindet sich Ihr Gerät direkt
@@ -210,7 +217,7 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
     <tbody>
       <tr><td>OpenStreetMap Foundation<br><span class="nota">tile.openstreetmap.org, nominatim.openstreetmap.org</span></td>
         <td>Kartenbilder; Ersatzsuche</td><td>Kartenausschnitt (Kacheln); Suchtext</td>
-        <td>Vereinigtes Königreich (Angemessenheitsbeschluss der EU)</td></tr>
+        <td>Ersatzsuche: Vereinigtes Königreich und Niederlande (für das Vereinigte Königreich gilt ein Angemessenheitsbeschluss der EU). Kartenbilder: ein weltweites Netz von Verteilservern; dieses Netz entscheidet bei jeder Anfrage, welcher Server antwortet.</td></tr>
       <tr><td>komoot GmbH — Photon<br><span class="nota">photon.komoot.io</span></td>
         <td>Ortssuche während der Eingabe</td><td>Suchtext</td><td>Deutschland (EU)</td></tr>
       <tr><td>dresel.systems — Overpass-Server<br><span class="nota">ovp.dresel.systems</span></td>
@@ -222,6 +229,8 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
         <td>Luftbild des portugiesischen Festlands, wenn Sie es wählen; nur in portugiesischen Skizzen</td><td>Kartenausschnitt (Kacheln)</td><td>Portugal (EU)</td></tr>
     </tbody>
   </table>
+  <p>Nach „Meinen Standort verwenden“ (Punkt 3) sind der Kartenausschnitt und der angefragte Bereich die des Ortes, an
+    dem Sie sich befinden.</p>
   <p>Diese Dienste verarbeiten die Daten als eigenständige Verantwortliche nach ihren eigenen Datenschutzerklärungen.
     Wenn Sie die Karte nicht verwenden (zum Beispiel bei einem von Hand gezeichneten Plan), stellt die App keine
     Anfragen an das Internet.</p>

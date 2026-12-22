@@ -157,7 +157,7 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
 </nav>
 <header class="topo">
   <h1>Política de<br><span class="fim">privacidade</span></h1>
-  <p class="meta">CroquiMax para Android, iPhone, iPad e Windows · versão 1.6, de 16/12/2026 · em vigor desde a primeira versão pública da aplicação (as versões 1.0 a 1.3 foram só para os testadores)</p>
+  <p class="meta">CroquiMax para Android, iPhone, iPad e Windows · versão 1.7, de 22/12/2026 · em vigor desde a primeira versão pública da aplicação (as versões 1.0 a 1.3 foram só para os testadores)</p>
 </header>
 <div class="corpo">
   <aside class="indice" aria-label="Índice"><p>Neste documento</p><ol id="lista"></ol></aside>
@@ -167,7 +167,7 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
     inteligência artificial. Os croquis, as notas, as matrículas e as medições ficam no seu aparelho e não são
     enviados ao responsável pela aplicação nem a terceiros. Só quando usa o mapa é que o aparelho pede imagens
     e dados cartográficos a serviços públicos, que recebem o endereço IP e a zona do mapa pedida (ou o texto
-    da pesquisa).
+    da pesquisa). Se carregar em «Usar a minha localização», essa zona é o sítio onde está.
   </div>
 
   <h2>1. Quem é o responsável</h2>
@@ -194,9 +194,14 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
 
   <h2>3. Localização («Usar a minha localização»)</h2>
   <p>No Android, no iPhone e no iPad, a aplicação pede autorização para saber a localização <strong>só quando carrega em «Usar a minha localização» no mapa</strong>.
-    A posição é lida uma vez para centrar o mapa e não é guardada nem enviada. Pode recusar ou retirar a
-    autorização nas definições do sistema; o resto da aplicação continua a funcionar. A versão Windows não usa
-    a localização.</p>
+    A posição é lida uma vez, nesse momento. O mapa abre nesse sítio e a aplicação marca à volta dele a área do
+    croqui (120 × 80 metros, ou o tamanho que já tiver escolhido). Para isso, o seu aparelho pede logo as imagens do
+    mapa e as ruas dessa área aos serviços indicados no ponto 4. Esses serviços ficam assim a saber onde está: o das
+    imagens do mapa, a zona; os do esboço, a área exata, centrada na sua posição.</p>
+  <p>A posição não é enviada ao responsável pela aplicação, que não a recebe nem a guarda. Se criar o croqui, a área
+    escolhida fica guardada no ficheiro do croqui, no seu aparelho. Pode recusar ou retirar a autorização nas
+    definições do sistema; o resto da aplicação continua a funcionar (pode procurar o local pela morada ou pelas
+    coordenadas). A versão Windows não usa a localização.</p>
 
   <h2>4. Serviços de mapas (só quando usa o mapa)</h2>
   <p>Para mostrar o mapa, pesquisar um lugar ou gerar o esboço das ruas, o seu aparelho comunica diretamente
@@ -208,7 +213,7 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
     <tbody>
       <tr><td>OpenStreetMap Foundation<br><span class="nota">tile.openstreetmap.org, nominatim.openstreetmap.org</span></td>
         <td>Imagens do mapa; pesquisa de reserva</td><td>Zona do mapa (mosaicos); texto da pesquisa</td>
-        <td>Reino Unido (decisão de adequação da UE)</td></tr>
+        <td>Pesquisa de reserva: Reino Unido e Países Baixos (o Reino Unido tem decisão de adequação da UE). Imagens do mapa: uma rede mundial de servidores de distribuição; é essa rede que decide, em cada pedido, qual responde.</td></tr>
       <tr><td>komoot GmbH — Photon<br><span class="nota">photon.komoot.io</span></td>
         <td>Pesquisa de lugares enquanto escreve</td><td>Texto da pesquisa</td><td>Alemanha (UE)</td></tr>
       <tr><td>dresel.systems — servidor Overpass<br><span class="nota">ovp.dresel.systems</span></td>
@@ -220,6 +225,7 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
         <td>Foto aérea (Portugal Continental), se a escolher; só nos croquis de Portugal</td><td>Zona do mapa (mosaicos)</td><td>Portugal (UE)</td></tr>
     </tbody>
   </table>
+  <p>Depois de «Usar a minha localização» (ponto 3), a zona do mapa e a área pedidas são as do sítio onde está.</p>
   <p>Estes serviços tratam os dados como responsáveis próprios, segundo as suas políticas de privacidade.
     Se não usar o mapa (por exemplo, numa planta desenhada à mão), a aplicação não faz pedidos à Internet.</p>
 
@@ -253,11 +259,12 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
 
   <section id="en" lang="en">
     <h2>Privacy <em>policy</em> (English)</h2>
-    <p class="nota">Version 1.6, of 16/12/2026 · in force from the first public release of the app (versions 1.0 to 1.3 were for testers only). The Portuguese text above prevails.</p>
+    <p class="nota">Version 1.7, of 22/12/2026 · in force from the first public release of the app (versions 1.0 to 1.3 were for testers only). The Portuguese text above prevails.</p>
     <div class="caixa"><strong>In short.</strong> CroquiMax has no accounts, ads, analytics or AI. Sketches, notes,
       licence plates and measurements stay on your device and are never sent to the developer or to third parties.
       Only when you use the map does your device request map images and data from public services, which receive your
-      IP address and the requested map area (or search text).</div>
+      IP address and the requested map area (or search text). If you tap "Usar a minha localização" (Use my location),
+      that area is the place where you are.</div>
     <h3>Controller</h3>
     <p>Daniel Buryy (individual), Vila Real de Santo António, Portugal.
       Contact: <a href="mailto:croquimax@gmail.com">croquimax@gmail.com</a>.</p>
@@ -268,11 +275,16 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
       on Android, iPhone and iPad they are picked with the system file picker, without access to your photos. Android cloud backup and
       device-to-device transfer are disabled for the app. On iPhone and iPad, the app folder holding the draft and preferences is excluded from iCloud backup. The developer has no access to any of this data.</p>
     <h3>Location</h3>
-    <p>On Android, iPhone and iPad only, requested only when you tap "Usar a minha localização" (Use my location) on the map; read once to centre the map,
-      never stored or sent. The Windows version does not use location.</p>
+    <p>On Android, iPhone and iPad only, requested only when you tap "Usar a minha localização" (Use my location) on the map.
+      The position is read once, at that moment. The map opens at that place and the app marks the sketch area around it
+      (120 × 80 metres, or the size you have already chosen). To do this, your device immediately requests the map images
+      and the streets of that area from the map services below, which therefore learn where you are: the map image
+      service learns the general area; the services that provide the streets learn the exact area, centred on your
+      position. The position is not sent to the developer, who neither receives nor stores it. If you create the sketch,
+      the chosen area is stored in the sketch file, on your device. The Windows version does not use location.</p>
     <h3>Map services</h3>
-    <p>When you use the map, your device contacts directly: OpenStreetMap Foundation (UK — map tiles, fallback
-      search), komoot GmbH Photon (Germany — place search), dresel.systems Overpass (Germany — streets and buildings;
+    <p>When you use the map, your device contacts directly: OpenStreetMap Foundation (map tiles, served by a worldwide
+      network of distribution servers that decides which server answers each request; fallback search, UK and the Netherlands), komoot GmbH Photon (Germany — place search), dresel.systems Overpass (Germany — streets and buildings;
       keeps IP and query for 14 days), Private.coffee Overpass (Austria — fallback and areas outside
       Europe; keeps part of the IP for up to 48 hours) and Direção-Geral do Território (Portugal — aerial photo, Portuguese sketches only).
       Each receives your IP address, the app identifier (name, version, website and the developer's contact email) and the request (map area or

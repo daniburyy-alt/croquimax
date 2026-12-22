@@ -157,7 +157,7 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
 </nav>
 <header class="topo">
   <h1>Privacy<br><span class="fim">policy</span></h1>
-  <p class="meta">CroquiMax for Android, iPhone, iPad and Windows · version 1.6 of 16/12/2026 · in force from the first public release of the app · Translation of the Portuguese text, with the same content</p>
+  <p class="meta">CroquiMax for Android, iPhone, iPad and Windows · version 1.7 of 22/12/2026 · in force from the first public release of the app · Translation of the Portuguese text, with the same content</p>
 </header>
 <div class="corpo">
   <aside class="indice" aria-label="Contents"><p>In this document</p><ol id="lista"></ol></aside>
@@ -166,7 +166,8 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
     <strong>In short.</strong> CroquiMax has no accounts, ads, usage analytics or artificial intelligence. Sketches,
     notes, registration numbers and measurements stay on your device and are not sent to the app's controller or to
     third parties. Only when you use the map does the device request map images and data from public services, which
-    receive your IP address and the requested map area (or the search text).
+    receive your IP address and the requested map area (or the search text). If you tap "Use my location", that area
+    is the place where you are.
   </div>
 
   <h2>1. Controller</h2>
@@ -190,9 +191,15 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
 
   <h2>3. Location ("Use my location")</h2>
   <p>On Android, iPhone and iPad, the app asks for permission to know your location <strong>only when you tap "Use my location" on the
-    map</strong>. The position is read once to centre the map and is neither stored nor sent. You can refuse or
-    withdraw the permission in the system settings; the rest of the app keeps working. The Windows version does not
-    use location.</p>
+    map</strong>. The position is read once, at that moment. The map opens at that place and the app marks the sketch
+    area around it (120 × 80 metres, or the size you have already chosen). To do this, your device immediately requests
+    the map images and the streets of that area from the services listed in point 4. Those services therefore learn
+    where you are: the map image service learns the general area; the services that provide the streets for the sketch
+    learn the exact area, centred on your position.</p>
+  <p>The position is not sent to the app's controller, who neither receives nor stores it. If you create the sketch,
+    the chosen area is stored in the sketch file, on your device. You can refuse or withdraw the permission in the
+    system settings; the rest of the app keeps working (you can find the place by its address or by its coordinates).
+    The Windows version does not use location.</p>
 
   <h2>4. Map services (only when you use the map)</h2>
   <p>To show the map, search for a place or generate the street sketch, your device communicates directly with the
@@ -205,7 +212,7 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
     <tbody>
       <tr><td>OpenStreetMap Foundation<br><span class="nota">tile.openstreetmap.org, nominatim.openstreetmap.org</span></td>
         <td>Map images; fallback search</td><td>Map area (tiles); search text</td>
-        <td>United Kingdom (EU adequacy decision)</td></tr>
+        <td>Fallback search: United Kingdom and the Netherlands (the United Kingdom has an EU adequacy decision). Map images: a worldwide network of distribution servers; that network decides, for each request, which server answers.</td></tr>
       <tr><td>komoot GmbH — Photon<br><span class="nota">photon.komoot.io</span></td>
         <td>Place search as you type</td><td>Search text</td><td>Germany (EU)</td></tr>
       <tr><td>dresel.systems — Overpass server<br><span class="nota">ovp.dresel.systems</span></td>
@@ -217,6 +224,7 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
         <td>Aerial photo of mainland Portugal, if you choose it; only in Portuguese sketches</td><td>Map area (tiles)</td><td>Portugal (EU)</td></tr>
     </tbody>
   </table>
+  <p>After "Use my location" (point 3), the map area and the area requested are those of the place where you are.</p>
   <p>These services process the data as independent controllers, under their own privacy policies. If you do not use
     the map (for example, for a plan drawn by hand), the app makes no requests to the internet.</p>
 

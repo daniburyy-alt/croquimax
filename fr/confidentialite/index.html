@@ -157,7 +157,7 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
 </nav>
 <header class="topo">
   <h1>Politique de<br><span class="fim">confidentialité</span></h1>
-  <p class="meta">CroquiMax pour Android, iPhone, iPad et Windows · version 1.6 du 16/12/2026 · en vigueur depuis la première version publique de l'application · Traduction du texte portugais, avec le même contenu</p>
+  <p class="meta">CroquiMax pour Android, iPhone, iPad et Windows · version 1.7 du 22/12/2026 · en vigueur depuis la première version publique de l'application · Traduction du texte portugais, avec le même contenu</p>
 </header>
 <div class="corpo">
   <aside class="indice" aria-label="Sommaire"><p>Dans ce document</p><ol id="lista"></ol></aside>
@@ -167,7 +167,8 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
     artificielle. Les croquis, les notes, les immatriculations et les mesures restent sur votre appareil et ne sont
     envoyés ni au responsable de l'application ni à des tiers. Seulement quand vous utilisez la carte, l'appareil
     demande des images et des données cartographiques à des services publics, qui reçoivent l'adresse IP et la zone
-    de carte demandée (ou le texte de la recherche).
+    de carte demandée (ou le texte de la recherche). Si vous appuyez sur «&nbsp;Utiliser ma position&nbsp;», cette zone est
+    l'endroit où vous êtes.
   </div>
 
   <h2>1. Responsable</h2>
@@ -195,9 +196,16 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
 
   <h2>3. Position («&nbsp;Utiliser ma position&nbsp;»)</h2>
   <p>Sur Android, iPhone et iPad, l'application demande l'autorisation de connaître la position <strong>uniquement quand vous appuyez
-    sur «&nbsp;Utiliser ma position&nbsp;» sur la carte</strong>. La position est lue une fois pour centrer la carte et n'est ni
-    enregistrée ni envoyée. Vous pouvez refuser ou retirer l'autorisation dans les réglages du système&nbsp;; le reste de
-    l'application continue de fonctionner. La version Windows n'utilise pas la position.</p>
+    sur «&nbsp;Utiliser ma position&nbsp;» sur la carte</strong>. La position est lue une fois, à ce moment-là. La carte s'ouvre à
+    cet endroit et l'application trace autour de lui la zone du croquis (120 × 80 mètres, ou la taille que vous avez
+    déjà choisie). Pour cela, votre appareil demande aussitôt les images de la carte et les rues de cette zone aux
+    services indiqués au point 4. Ces services savent ainsi où vous êtes&nbsp;: celui des images de la carte, le
+    secteur&nbsp;; ceux de l'esquisse, la zone exacte, centrée sur votre position.</p>
+  <p>La position n'est pas envoyée au responsable de l'application, qui ne la reçoit pas et ne l'enregistre pas. Si
+    vous créez le croquis, la zone choisie est enregistrée dans le fichier du croquis, sur votre appareil. Vous pouvez
+    refuser ou retirer l'autorisation dans les réglages du système&nbsp;; le reste de l'application continue de
+    fonctionner (vous pouvez chercher le lieu par l'adresse ou par les coordonnées). La version Windows n'utilise pas
+    la position.</p>
 
   <h2>4. Services de cartes (seulement quand vous utilisez la carte)</h2>
   <p>Pour afficher la carte, chercher un lieu ou générer l'esquisse des rues, votre appareil communique directement
@@ -210,7 +218,7 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
     <tbody>
       <tr><td>OpenStreetMap Foundation<br><span class="nota">tile.openstreetmap.org, nominatim.openstreetmap.org</span></td>
         <td>Images de la carte&nbsp;; recherche de secours</td><td>Zone de la carte (tuiles)&nbsp;; texte de la recherche</td>
-        <td>Royaume-Uni (décision d'adéquation de l'UE)</td></tr>
+        <td>Recherche de secours&nbsp;: Royaume-Uni et Pays-Bas (le Royaume-Uni bénéficie d'une décision d'adéquation de l'UE). Images de la carte&nbsp;: un réseau mondial de serveurs de distribution&nbsp;; c'est ce réseau qui décide, à chaque demande, lequel répond.</td></tr>
       <tr><td>komoot GmbH — Photon<br><span class="nota">photon.komoot.io</span></td>
         <td>Recherche de lieux pendant la saisie</td><td>Texte de la recherche</td><td>Allemagne (UE)</td></tr>
       <tr><td>dresel.systems — serveur Overpass<br><span class="nota">ovp.dresel.systems</span></td>
@@ -222,6 +230,8 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
         <td>Photo aérienne du Portugal continental, si vous la choisissez&nbsp;; seulement dans les croquis du Portugal</td><td>Zone de la carte (tuiles)</td><td>Portugal (UE)</td></tr>
     </tbody>
   </table>
+  <p>Après «&nbsp;Utiliser ma position&nbsp;» (point 3), la zone de carte et la zone demandées sont celles de l'endroit où
+    vous êtes.</p>
   <p>Ces services traitent les données en tant que responsables indépendants, selon leurs propres politiques de
     confidentialité. Si vous n'utilisez pas la carte (par exemple pour un plan dessiné à la main), l'application ne
     fait aucune demande sur Internet.</p>

@@ -157,7 +157,7 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
 </nav>
 <header class="topo">
   <h1>Informativa sulla<br><span class="fim">privacy</span></h1>
-  <p class="meta">CroquiMax per Android, iPhone, iPad e Windows · versione 1.6 del 16/12/2026 · in vigore dalla prima versione pubblica dell'app · Traduzione del testo portoghese, con lo stesso contenuto</p>
+  <p class="meta">CroquiMax per Android, iPhone, iPad e Windows · versione 1.7 del 22/12/2026 · in vigore dalla prima versione pubblica dell'app · Traduzione del testo portoghese, con lo stesso contenuto</p>
 </header>
 <div class="corpo">
   <aside class="indice" aria-label="Indice"><p>In questo documento</p><ol id="lista"></ol></aside>
@@ -166,7 +166,8 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
     <strong>In breve.</strong> CroquiMax non ha account, pubblicità, analisi d'uso né intelligenza artificiale. Schizzi,
     note, targhe e misure restano sul dispositivo e non vengono inviati al titolare dell'app né a terzi. Solo quando usa
     la mappa il dispositivo chiede immagini e dati della mappa a servizi pubblici, che ricevono il suo indirizzo IP e
-    la zona di mappa richiesta (o il testo della ricerca).
+    la zona di mappa richiesta (o il testo della ricerca). Se tocca «Usa la mia posizione», quella zona è il luogo in
+    cui si trova.
   </div>
 
   <h2>1. Titolare del trattamento</h2>
@@ -192,8 +193,14 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
 
   <h2>3. Posizione («Usa la mia posizione»)</h2>
   <p>Su Android, iPhone e iPad l'app chiede il permesso di conoscere la sua posizione <strong>solo quando tocca «Usa la mia posizione»
-    sulla mappa</strong>. La posizione viene letta una volta per centrare la mappa e non viene né salvata né inviata.
-    Può negare o revocare il permesso nelle impostazioni del sistema; il resto dell'app continua a funzionare. La
+    sulla mappa</strong>. La posizione viene letta una volta, in quel momento. La mappa si apre in quel punto e l'app
+    segna intorno ad esso l'area dello schizzo (120 × 80 metri, o la dimensione che ha già scelto). Per farlo, il
+    dispositivo chiede subito le immagini della mappa e le strade di quell'area ai servizi indicati al punto 4. Questi
+    servizi vengono così a sapere dove si trova: quello delle immagini della mappa, la zona; quelli delle strade dello
+    schizzo, l'area esatta, centrata sulla sua posizione.</p>
+  <p>La posizione non viene inviata al titolare dell'app, che non la riceve né la conserva. Se crea lo schizzo, l'area
+    scelta resta salvata nel file dello schizzo, sul dispositivo. Può negare o revocare il permesso nelle impostazioni
+    del sistema; il resto dell'app continua a funzionare (può cercare il luogo tramite l'indirizzo o le coordinate). La
     versione per Windows non usa la posizione.</p>
 
   <h2>4. Servizi di mappa (solo quando usa la mappa)</h2>
@@ -207,7 +214,7 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
     <tbody>
       <tr><td>OpenStreetMap Foundation<br><span class="nota">tile.openstreetmap.org, nominatim.openstreetmap.org</span></td>
         <td>Immagini della mappa; ricerca di riserva</td><td>Zona della mappa (tessere); testo della ricerca</td>
-        <td>Regno Unito (decisione di adeguatezza dell'UE)</td></tr>
+        <td>Ricerca di riserva: Regno Unito e Paesi Bassi (il Regno Unito ha una decisione di adeguatezza dell'UE). Immagini della mappa: una rete mondiale di server di distribuzione; è questa rete a decidere, a ogni richiesta, quale risponde.</td></tr>
       <tr><td>komoot GmbH — Photon<br><span class="nota">photon.komoot.io</span></td>
         <td>Ricerca dei luoghi mentre scrive</td><td>Testo della ricerca</td><td>Germania (UE)</td></tr>
       <tr><td>dresel.systems — server Overpass<br><span class="nota">ovp.dresel.systems</span></td>
@@ -219,6 +226,7 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
         <td>Foto aerea del Portogallo continentale, se la sceglie; solo negli schizzi portoghesi</td><td>Zona della mappa (tessere)</td><td>Portogallo (UE)</td></tr>
     </tbody>
   </table>
+  <p>Dopo «Usa la mia posizione» (punto 3), la zona della mappa e l'area richieste sono quelle del luogo in cui si trova.</p>
   <p>Questi servizi trattano i dati come titolari autonomi, secondo le proprie informative sulla privacy. Se non usa la
     mappa (per esempio per una planimetria disegnata a mano), l'app non fa richieste a Internet.</p>
 

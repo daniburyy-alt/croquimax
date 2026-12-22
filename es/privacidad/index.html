@@ -157,7 +157,7 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
 </nav>
 <header class="topo">
   <h1>Política de<br><span class="fim">privacidad</span></h1>
-  <p class="meta">CroquiMax para Android, iPhone, iPad y Windows · versión 1.6, de 16/12/2026 · en vigor desde la primera versión pública de la aplicación · Traducción del texto portugués, con el mismo contenido</p>
+  <p class="meta">CroquiMax para Android, iPhone, iPad y Windows · versión 1.7, de 22/12/2026 · en vigor desde la primera versión pública de la aplicación · Traducción del texto portugués, con el mismo contenido</p>
 </header>
 <div class="corpo">
   <aside class="indice" aria-label="Índice"><p>En este documento</p><ol id="lista"></ol></aside>
@@ -167,7 +167,7 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
     artificial. Los croquis, las notas, las matrículas y las mediciones se quedan en su dispositivo y no se envían
     al responsable de la aplicación ni a terceros. Solo cuando usa el mapa, el dispositivo pide imágenes y datos
     cartográficos a servicios públicos, que reciben la dirección IP y la zona del mapa pedida (o el texto de la
-    búsqueda).
+    búsqueda). Si pulsa «Usar mi ubicación», esa zona es el lugar donde está.
   </div>
 
   <h2>1. Responsable</h2>
@@ -193,9 +193,15 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
 
   <h2>3. Ubicación («Usar mi ubicación»)</h2>
   <p>En Android, iPhone y iPad, la aplicación pide permiso para conocer la ubicación <strong>solo cuando pulsa «Usar mi ubicación»
-    en el mapa</strong>. La posición se lee una vez para centrar el mapa y no se guarda ni se envía. Puede denegar o
-    retirar el permiso en los ajustes del sistema; el resto de la aplicación sigue funcionando. La versión para
-    Windows no usa la ubicación.</p>
+    en el mapa</strong>. La posición se lee una vez, en ese momento. El mapa se abre en ese lugar y la aplicación marca
+    a su alrededor el área del croquis (120 × 80 metros, o el tamaño que ya haya elegido). Para ello, su dispositivo
+    pide enseguida las imágenes del mapa y las calles de esa área a los servicios indicados en el punto 4. Esos
+    servicios saben así dónde está: el de las imágenes del mapa, la zona; los del boceto, el área exacta, centrada en
+    su posición.</p>
+  <p>La posición no se envía al responsable de la aplicación, que no la recibe ni la guarda. Si crea el croquis, el
+    área elegida queda guardada en el archivo del croquis, en su dispositivo. Puede denegar o retirar el permiso en los
+    ajustes del sistema; el resto de la aplicación sigue funcionando (puede buscar el lugar por la dirección o por las
+    coordenadas). La versión para Windows no usa la ubicación.</p>
 
   <h2>4. Servicios de mapas (solo cuando usa el mapa)</h2>
   <p>Para mostrar el mapa, buscar un lugar o generar el boceto de las calles, su dispositivo se comunica
@@ -209,7 +215,7 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
     <tbody>
       <tr><td>OpenStreetMap Foundation<br><span class="nota">tile.openstreetmap.org, nominatim.openstreetmap.org</span></td>
         <td>Imágenes del mapa; búsqueda de reserva</td><td>Zona del mapa (teselas); texto de la búsqueda</td>
-        <td>Reino Unido (decisión de adecuación de la UE)</td></tr>
+        <td>Búsqueda de reserva: Reino Unido y Países Bajos (el Reino Unido tiene decisión de adecuación de la UE). Imágenes del mapa: una red mundial de servidores de distribución; es esa red la que decide, en cada petición, cuál responde.</td></tr>
       <tr><td>komoot GmbH — Photon<br><span class="nota">photon.komoot.io</span></td>
         <td>Búsqueda de lugares mientras escribe</td><td>Texto de la búsqueda</td><td>Alemania (UE)</td></tr>
       <tr><td>dresel.systems — servidor Overpass<br><span class="nota">ovp.dresel.systems</span></td>
@@ -221,6 +227,7 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
         <td>Foto aérea de Portugal continental, si la elige; solo en los croquis de Portugal</td><td>Zona del mapa (teselas)</td><td>Portugal (UE)</td></tr>
     </tbody>
   </table>
+  <p>Después de «Usar mi ubicación» (punto 3), la zona del mapa y el área pedidas son las del lugar donde está.</p>
   <p>Estos servicios tratan los datos como responsables propios, según sus políticas de privacidad. Si no usa el
     mapa (por ejemplo, en un plano dibujado a mano), la aplicación no hace peticiones a Internet.</p>
 
