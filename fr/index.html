@@ -162,6 +162,11 @@ body.entrada { overflow-x: hidden; }
 .loja .seta { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--destaque); color: #170900; transition: transform .35s cubic-bezier(.2,.7,.1,1); }
 .loja:hover { color: var(--texto); border-color: var(--destaque); transform: translateY(-2px); box-shadow: 0 16px 34px -18px color-mix(in srgb, var(--destaque) 70%, transparent); }
 .loja:hover .seta { transform: translateX(3px); }
+.loja.breve { border-style: dashed; background: none; cursor: default; }
+.loja.breve b { color: var(--suave); }
+.loja.breve .seta { background: none; border: 1px solid var(--linha); color: var(--suave); }
+.loja.breve:hover { border-color: var(--linha); transform: none; box-shadow: none; }
+.loja.breve:hover .seta { transform: none; }
 .gratis { margin: 20px 0 0; font: 500 12px/1.6 "Geist Mono", monospace; letter-spacing: .12em; text-transform: uppercase; color: var(--destaque); animation: entra .9s .3s cubic-bezier(.2,.7,.1,1) both; }
 :root { --folha-luz: rgb(255 107 31 / .34); --folha-sombra: rgb(0 0 0 / .55); }
 @media (prefers-color-scheme: light) { :root:not([data-tema="escuro"]) { --folha-luz: rgb(242 96 15 / .26); --folha-sombra: rgb(0 0 0 / .20); } }
@@ -205,7 +210,7 @@ body.entrada { overflow-x: hidden; }
       <p class="k">N° 01 — CROQUIS D'ACCIDENT</p>
       <h1>Des lieux<br><span class="fim">à la feuille.</span></h1>
       <p class="sub">De ce que vous avez observé sur place à une feuille qu'une autre personne peut interpréter : plan à l'échelle, points de mesure et légende.</p>
-      <div class="lojas" aria-label="Boutiques"><a class="loja" data-loja="play" href="https://play.google.com/store/apps/details?id=pt.croquimax.app" rel="noopener"><span><small>Disponible sur</small><b>Google Play</b></span><span class="seta"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="loja" data-loja="ms" href="https://apps.microsoft.com/detail/9NF192M34S74" rel="noopener"><span><small>Obtenir sur</small><b>Microsoft Store</b></span><span class="seta"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+      <div class="lojas" aria-label="Boutiques"><a class="loja" data-loja="play" href="https://play.google.com/store/apps/details?id=pt.croquimax.app" rel="noopener"><span><small>Disponible sur</small><b>Google Play</b></span><span class="seta"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="loja" data-loja="ms" href="https://apps.microsoft.com/detail/9NF192M34S74" rel="noopener"><span><small>Obtenir sur</small><b>Microsoft Store</b></span><span class="seta"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><span class="loja breve" data-loja="apple"><span><small>Bientôt sur l’</small><b>App Store</b></span><span class="seta"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span></span></div>
       <p class="gratis">Essai gratuit · ensuite, abonnement annuel ou achat unique</p>
     </div>
     <div class="palco"><figure><img src="../folhas/fr-1700.webp" srcset="../folhas/fr-1000.webp 1000w, ../folhas/fr-1700.webp 1700w" sizes="(max-width: 900px) min(560px, 92vw), 565px" width="1700" height="1202" alt="Exemple de feuille exportée, avec des données fictives"></figure></div>
