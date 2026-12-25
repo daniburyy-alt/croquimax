@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CroquiMax · Del lugar a la hoja.</title>
-<meta name="description" content="CroquiMax: el croquis del accidente hecho en el lugar, a escala y con la leyenda hecha. Android, iPhone, iPad y Windows.">
-<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="CroquiMax: el croquis del accidente hecho en el lugar, a escala y con la leyenda hecha. Android y Windows.">
+
 <link rel="alternate" hreflang="pt-PT" href="../">
 <link rel="alternate" hreflang="es-ES" href="../es/">
 <link rel="alternate" hreflang="fr-FR" href="../fr/">
@@ -163,11 +163,17 @@ body.entrada { overflow-x: hidden; }
 .loja:hover { color: var(--texto); border-color: var(--destaque); transform: translateY(-2px); box-shadow: 0 16px 34px -18px color-mix(in srgb, var(--destaque) 70%, transparent); }
 .loja:hover .seta { transform: translateX(3px); }
 .gratis { margin: 20px 0 0; font: 500 12px/1.6 "Geist Mono", monospace; letter-spacing: .12em; text-transform: uppercase; color: var(--destaque); animation: entra .9s .3s cubic-bezier(.2,.7,.1,1) both; }
-.palco { perspective: 1400px; animation: entra 1.1s .2s cubic-bezier(.2,.7,.1,1) both; }
-.palco figure { margin: 0; transform: rotateX(16deg) rotateY(-20deg) rotateZ(3deg); transform-style: preserve-3d; animation: flutuar 9s ease-in-out infinite; }
-.palco img { display: block; width: 100%; height: auto; border-radius: 8px; background: #fff;
-  box-shadow: -40px 60px 90px -30px rgba(0,0,0,.65), 0 0 0 1px rgba(0,0,0,.06); }
-@keyframes flutuar { 50% { transform: rotateX(12deg) rotateY(-14deg) rotateZ(2deg) translateY(-12px); } }
+:root { --folha-luz: rgb(255 107 31 / .34); --folha-sombra: rgb(0 0 0 / .55); }
+@media (prefers-color-scheme: light) { :root:not([data-tema="escuro"]) { --folha-luz: rgb(242 96 15 / .26); --folha-sombra: rgb(0 0 0 / .20); } }
+:root[data-tema="claro"] { --folha-luz: rgb(242 96 15 / .26); --folha-sombra: rgb(0 0 0 / .20); }
+/* A folha do Início da app: a mesma matriz (perspetiva 1/0,0011; −0,32, 0,16 e 0,035 rad, com o eixo z ao contrário
+   do Flutter), 6 px para cima e para baixo em 7 s, e as duas sombras de sombraDaFolha, à medida da largura. */
+.palco { container-type: inline-size; animation: entra 1.1s .2s cubic-bezier(.2,.7,.1,1) both; }
+.palco figure { margin: 0; animation: flutuar 3.53s cubic-bezier(.37,0,.63,1) infinite alternate; }
+.palco img { display: block; width: 100%; height: auto; border-radius: 6px; background: #fff;
+  transform: perspective(909px) rotateX(-.32rad) rotateY(.16rad) rotateZ(.035rad);
+  box-shadow: 0 10.33cqw 17.3cqw -4.33cqw var(--folha-luz), 0 3.67cqw 6.5cqw -1.33cqw var(--folha-sombra); }
+@keyframes flutuar { from { transform: translateY(-6px); } to { transform: translateY(6px); } }
 .pontos { max-width: 1240px; margin: 0 auto; padding: 24px 24px 72px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; list-style: none; }
 .pontos li { border-top: 1px solid var(--linha); padding-top: 18px; color: var(--suave); font-size: 15.5px; line-height: 1.55; }
 .pontos b { display: block; margin-bottom: 6px; color: var(--texto); font-weight: 500; font-size: 18px; }
@@ -202,7 +208,7 @@ body.entrada { overflow-x: hidden; }
       <div class="lojas" aria-label="Tiendas"><a class="loja" data-loja="play" href="https://play.google.com/store/apps/details?id=pt.croquimax.app" rel="noopener"><span><small>Disponible en</small><b>Google Play</b></span><span class="seta"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="loja" data-loja="ms" href="https://apps.microsoft.com/detail/9NF192M34S74" rel="noopener"><span><small>Obtener en</small><b>Microsoft Store</b></span><span class="seta"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
       <p class="gratis">Pruébelo gratis · después, suscripción anual o compra única</p>
     </div>
-    <div class="palco"><figure><img src="../folha-exemplo.jpg" width="1400" height="990" alt="Ejemplo de hoja exportada, con datos ficticios"></figure></div>
+    <div class="palco"><figure><img src="../folhas/es-1700.webp" srcset="../folhas/es-1000.webp 1000w, ../folhas/es-1700.webp 1700w" sizes="(max-width: 900px) min(560px, 92vw), 565px" width="1700" height="1202" alt="Ejemplo de hoja exportada, con datos ficticios"></figure></div>
   </section>
   <ul class="pontos"><li><b><span>01</span>Generar boceto</b>Las calles, los edificios y los comercios de la zona, dibujados solos.</li><li><b><span>02</span>La leyenda se hace sola</b>Vehículos, matrículas y mediciones entran ya ordenados.</li><li><b><span>03</span>Sus datos se quedan con usted</b>Sin cuentas ni publicidad. Los croquis se quedan en el dispositivo.</li></ul>
 </main>
@@ -228,8 +234,15 @@ body.entrada { overflow-x: hidden; }
   const primeira = ios ? "apple" : /Android|CrOS/.test(ua) ? "play" : /Windows/.test(ua) ? "ms" : "";
   const b = primeira && lojas.querySelector(`[data-loja="${primeira}"]`);
   if (b) lojas.prepend(b);
-  // No iPhone e no iPad só a App Store (quando já houver o botão dela).
-  if (ios && b) lojas.querySelectorAll('.loja:not([data-loja="apple"])').forEach(x => x.remove());
+  // Quem abre o link (WhatsApp, pesquisa) vê todas as lojas. No iPhone e no iPad,
+  // quem chega pelas páginas legais, que são as que a app abre, vê só a App Store
+  // (regras 2.3.10 e 3.1.1 da Apple). A visita fica com a origem da primeira
+  // página, para não mudar ao trocar de língua ou ao ir ler os termos e voltar.
+  let origem = null;
+  try { origem = sessionStorage.getItem("croquimax-origem"); } catch (e) {}
+  origem = origem || (document.referrer.startsWith(location.origin + "/") ? "legais" : "entrada");
+  try { sessionStorage.setItem("croquimax-origem", origem); } catch (e) {}
+  if (ios && origem === "legais") lojas.querySelectorAll('.loja:not([data-loja="apple"])').forEach(x => x.remove());
 })();
 </script>
 </body>

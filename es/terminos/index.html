@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CroquiMax · Términos de uso</title>
 <meta name="description" content="Términos de uso de la aplicación CroquiMax (Android, iPhone, iPad y Windows).">
-<meta name="robots" content="noindex, nofollow">
+
 <link rel="alternate" hreflang="pt-PT" href="../../termos/">
 <link rel="alternate" hreflang="es-ES" href="../../es/terminos/">
 <link rel="alternate" hreflang="fr-FR" href="../../fr/conditions/">
@@ -302,6 +302,8 @@ h1, .meta { animation: entra .9s cubic-bezier(.2,.7,.1,1) both; }
     raiz.dataset.tema = escuro ? "claro" : "escuro";
     try { localStorage.setItem("croquimax-tema", raiz.dataset.tema); } catch (e) {}
   });
+  // A visita começou numa página legal (é o que a app abre): ver JS_ENTRADA em entrada.py.
+  try { if (!sessionStorage.getItem("croquimax-origem")) sessionStorage.setItem("croquimax-origem", "legais"); } catch (e) {}
   // Separadores que não cabem (nomes compridos num ecrã estreito): mostrar o atual.
   const abas = document.querySelector(".nav .abas"), atual = abas.querySelector("[aria-current]");
   if (atual && abas.scrollWidth > abas.clientWidth) abas.scrollLeft = atual.offsetLeft - abas.offsetLeft - 8;
